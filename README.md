@@ -21,5 +21,15 @@ Kaggle URL for data: https://www.kaggle.com/competitions/ultrasound-nerve-segmen
 
 
 **Train and Test pictures will be given in data**
---USNS/data/train
---USNS/data/test
+
+--USNS/data/train/
+
+--USNS/data/test/
+
+<1> Run the import_data_script.py from 'USNS/'
+<2> Run the train_val_split.py from 'USNS/'
+<3> Run unet_model.ipynb from 'USNS/'
+
+***The gradient descent path for model will be stored in 'USNS/model/'
+
+***The test masks predictions will be stored in 'USNS/data/test_pred_arr/'
