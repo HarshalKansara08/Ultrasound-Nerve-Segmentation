@@ -20,8 +20,6 @@ Kaggle URL for data: https://www.kaggle.com/competitions/ultrasound-nerve-segmen
 --USNS/model/
 
 
-Below 2 will be given in data
-
+**Train and Test pictures will be given in data**
 --USNS/data/train
-
 --USNS/data/test
