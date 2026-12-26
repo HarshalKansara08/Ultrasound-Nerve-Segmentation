@@ -7,6 +7,8 @@ Kaggle URL for data: https://www.kaggle.com/competitions/ultrasound-nerve-segmen
 
 -Make the following folder structure:
 
+--USNS/
+
 --USNS/data/splits/
 
 --USNS/data/test_arr/
